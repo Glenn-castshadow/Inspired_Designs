@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh pr *)",
+      "PowerShell(gh pr list 2>&1)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
